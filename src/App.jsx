@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Home from "./components/Home.jsx";
+import Home from "./components/Home";
 import Game from "./components/Game";
 import Result from "./components/Result";
 

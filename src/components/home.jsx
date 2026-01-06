@@ -108,7 +108,7 @@ export default function Home({ setPage, setTotalQ, setMarksPerQ, setTeams }) {
           onClick={startGame}
           className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
         >
-          Start Quiz
+          Start Quiz Game
         </button>
       </div>
     </div>
